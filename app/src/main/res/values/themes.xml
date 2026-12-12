@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FFM" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#F57C00</item>
+    </style>
+</resources>
